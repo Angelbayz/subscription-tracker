@@ -1,5 +1,8 @@
 # Subtrack — Subscription tracker
 
+**Live app:** [Open Subtrack](https://subscriptiontracker0.netlify.app/)
+
+
 A simple project for your Netlify website, with Supabase accounts and database, and reminders sent from one project Gmail account.
 
 Use the **Supabase Free plan** for accounts and saved data, and the **Netlify Free plan** for hosting and scheduled functions, within their usage limits. **Supabase Storage is not used. No sender domain purchase or Resend account is needed.** Gmail sending is suitable for a small project, subject to Google's account and sending limits. [Supabase pricing](https://supabase.com/pricing), [Netlify pricing](https://www.netlify.com/pricing/).
