@@ -1,0 +1,11 @@
+node_modules/
+.npm-cache/
+dist/
+.env
+.env.*
+!.env.example
+.netlify/
+*.log
+coverage/
+.test-build/
+subtrack-package.zip
